@@ -1009,14 +1009,14 @@
                 @yield('content')
 
     <nav class="bottom-nav">
-    <a href="{{url('/')}}" class="nav-item {{ request()->is('home') ? 'active' : '' }}">
+    <a href="{{url('/')}}" class="nav-item {{ request()->is('/') ? 'active' : '' }}">
       <i class="bi bi-house-door"></i>
       <span class="under">Home</span>
     </a>
    
-    <a href="{{url('/')}}" class="nav-item {{ request()->is('home') ? 'active' : '' }}">
+    <a href="{{url('orders')}}" class="nav-item {{ request()->is('orders') ? 'active' : '' }}">
       <i class="bi bi-receipt"></i>
-      <span class="under">Orderrs</span>
+      <span class="under">Orders</span>
     </a>
   </nav>
 

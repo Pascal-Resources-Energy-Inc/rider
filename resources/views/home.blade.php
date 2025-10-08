@@ -39,7 +39,7 @@
     <div class="mb-4">
         <div class="d-flex justify-content-between align-items-center mb-3">
             <h3 class="h5 fw-bold mb-0 text-dark">Orders</h3>
-            <a href="#" class="text-primary text-decoration-none fw-medium small">See more</a>
+            <a href="{{url('orders')}}" class="text-primary text-decoration-none fw-medium small">See more</a>
         </div>
 
         <div class="d-flex flex-column gap-3">

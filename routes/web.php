@@ -20,3 +20,7 @@ Route::get('/', function () {
 Route::get('/view_detail', function () {
     return view('view_detail');
 });
+
+Route::get('/orders', function () {
+    return view('orders');
+});
